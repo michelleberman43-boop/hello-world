@@ -1,5 +1,1 @@
-# Hello World
-Groceries
-
--crackers
--milk
+# This is my personal website.
